@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 # 💫 About Me:
-🚀 Final Year IT Student | Aspiring Software Engineer  <br>💻 Focused on Data Structures & Algorithms (Java) and Full Stack Development (MERN)  <br>🎯 Targeting High-Impact Product-Based Companies  <br><br>I am currently building strong foundations in:<br>- DSA & Problem Solving (Java)<br>- Backend Development (Node.js, Express)<br>- Frontend Development (React)<br>- Database Systems (MongoDB, SQL)<br>- Core CS Fundamentals (OS, CN, DBMS)<br><br>I believe in disciplined execution, deep work, and continuous self-improvement.
+🚀 Final Year IT Student | Aspiring Software Engineer  <br>💻 Focused on Data Structures & Algorithms (Java) and Full Stack Development (MERN)  <br>🎯 Targeting High-Impact Product-Based Companies  <br><br>I am currently building strong foundations in:<br>- DSA & Problem Solving (Java)<br>- Backend Development (Node.js, Express)<br>- Frontend Development (React)<br>- Database Systems (MongoDB, SQL)<br>- Core CS Fundamentals (OOP, OS, CN, DBMS)<br><br>I believe in disciplined execution, deep work, and continuous self-improvement.
 
 
 ## 🌐 Socials:
